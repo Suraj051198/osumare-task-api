@@ -181,6 +181,3 @@ If `API_KEY` is set, add `-H "x-api-key: secret123"` to POST, PUT and DELETE req
 
 Import `postman_collection.json` and run the whole collection. Each request checks its expected status code. Start the server with `API_KEY=secret123` so that the requests in the "API key" folder return 401 as expected. The other folders also work without a key.
 
-## AI usage
-
-Claude, an AI assistant by Anthropic, was used to write the code, documentation and Postman collection in this project, and to test the API.
